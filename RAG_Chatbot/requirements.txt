@@ -1,0 +1,8 @@
+gradio
+sentencepiece
+transformers
+torch
+sentence-transformers
+chromadb
+pypdf
+huggingface_hub
